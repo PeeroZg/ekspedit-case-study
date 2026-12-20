@@ -20,7 +20,6 @@ The UI is in Croatian.
 
 ## At a glance
 
-<!-- TODO: total titles and issues since May 2026 from the production app -->
 
 | | |
 | --- | --- |
